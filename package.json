@@ -1,0 +1,17 @@
+{
+  "name": "bloom-filter-demo",
+  "version": "1.0.0",
+  "main": "dist/demo.js",
+  "scripts": {
+    "dev": "ts-node src/demo.ts",
+    "build": "tsc",
+    "start": "node dist/demo.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
